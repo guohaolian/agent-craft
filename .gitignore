@@ -1,0 +1,6 @@
+# ReCode local database
+.recode
+faiss_index
+models
+chroma_db_war_and_peace_bge_small_en_v1.5
+.env
